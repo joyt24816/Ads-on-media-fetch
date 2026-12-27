@@ -1,0 +1,9 @@
+{
+  "appEnabled": true,
+  "disabledMessage": "التطبيق متوقف مؤقتاً للصيانة، يرجى المحاولة لاحقاً.",
+  "latestVersionCode": 2,
+  "latestVersionName": "1.1.0",
+  "minSupportedVersionCode": 2,
+  "updateUrl": "https://github.com/joyt24816/media-fetch/releases",
+  "message": "يوجد تحديث جديد متاح للتطبيق، يرجى التحديث للاستمرار بأفضل أداء."
+}
